@@ -16,11 +16,11 @@
 
 <img width="377" alt="Screen Shot 2565-09-21 at 10 25 00" src="https://user-images.githubusercontent.com/112912532/191393822-166186e1-7917-4d88-957d-09c0eb74a956.png">
 
-<img width="1792" alt="Screen Shot 2565-09-21 at 10 29 25" src="https://user-images.githubusercontent.com/112912532/191394046-7edc3ed1-8e12-482c-8a72-294d
+<img width="1792" alt="Screen Shot 2565-09-21 at 10 29 25" src="https://user-images.githubusercontent.com/112912532/191394046-7edc3ed1-8e12-482c-8a72-294dfde634f6.png">
+
+
 
 <img width="1792" alt="Screen Shot 2565-09-21 at 10 30 26" src="https://user-images.githubusercontent.com/112912532/191394148-fe758cb9-3d5f-4aa1-a360-bf2328f35ec2.png">
-fde634f6.png">
-
 
 
 
