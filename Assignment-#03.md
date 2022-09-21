@@ -19,8 +19,73 @@
 <img width="1792" alt="Screen Shot 2565-09-21 at 10 29 25" src="https://user-images.githubusercontent.com/112912532/191394046-7edc3ed1-8e12-482c-8a72-294dfde634f6.png">
 
 
-
 <img width="1792" alt="Screen Shot 2565-09-21 at 10 30 26" src="https://user-images.githubusercontent.com/112912532/191394148-fe758cb9-3d5f-4aa1-a360-bf2328f35ec2.png">
+
+> script
+
+
+install.packages("rgdal")
+library(rgdal)
+
+install.packages(c("sf", "tmap", "tmaptools", "RSQLite", "tidyverse"), 
+                 repos = "https://www.stats.bris.ac.uk/R/")
+
+###############################################################################
+
+library(sf)
+
+shape <- st_read("/Users/jaun/Desktop/wk1/ESRI/London_Borough_Excluding_MHW.shp")
+
+summary(shape)
+
+plot(shape)
+
+library(sf)
+shape %>% 
+  st_geometry() %>%
+  plot()
+
+library(tidyverse)
+
+mycsv <- read_csv("/Users/jaun/Desktop/fly-tipping-borough.csv", skip = 1)
+
+mycsv
+
+shape <- shape%>%
+  merge(.,
+        mycsv,
+        by.x="GSS_CODE", 
+        by.y="Row Labels")
+
+shape%>%
+  head(., n=10)
+
+library(tmap)
+tmap_mode("plot")
+
+shape %>%
+  qtm(.,fill = "2012-13")
+
+shape %>%
+  st_write(.,"/Users/jaun/Desktop/wk03.gpkg",
+           delete_layer=TRUE)
+
+library(readr)
+library(RSQLite)
+
+con <- dbConnect(RSQLite::SQLite(),dbname="/Users/jaun/Desktop/wk03.gpkg")
+
+con %>%
+  dbListTables()
+
+con %>%
+  dbWriteTable(.,
+               "wk03_csv",
+               mycsv,
+               overwrite=TRUE)
+
+con %>% 
+  dbDisconnect()
 
 
 
