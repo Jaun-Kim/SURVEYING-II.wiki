@@ -63,5 +63,14 @@
 
 > 3.6.3 Using more data
 
+<img width="1792" alt="Screen Shot 2565-10-04 at 15 50 23" src="https://user-images.githubusercontent.com/112912532/193753082-e9e72ac1-7c18-4a8f-b8cf-3e373f940c66.png">
+
+
+<img width="1792" alt="Screen Shot 2565-10-04 at 15 52 36" src="https://user-images.githubusercontent.com/112912532/193753601-9949def5-f4b9-4d2d-969c-fbe22879ff46.png">
+
+<img width="1792" alt="Screen Shot 2565-10-04 at 15 54 08" src="https://user-images.githubusercontent.com/112912532/193753958-57939347-a142-47fb-b90c-e06d5667f4bc.png">
+
+
+
 
 
