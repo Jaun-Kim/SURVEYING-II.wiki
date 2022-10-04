@@ -3,7 +3,7 @@
 > 3.5.1.1 Vector
 
 * need to source and load a vector of Australia. Go to: _https://gadm.org/download_country_v3.html_ and download the GeoPackage
-* see what is inside it with st_layers()…
+* see what is inside it with `st_layers()`
 
 <img width="1792" alt="Screen Shot 2565-10-01 at 12 43 51" src="https://user-images.githubusercontent.com/112912532/193386352-f74b2fe7-c44e-47bc-91da-1f8c718ac4ed.png">
 
@@ -19,8 +19,8 @@
 
 > 3.5.1.3 EPSG
 
-* The EPSG code for the WGS84 World Geodetic System (usually the default CRS for most spatial data) is 4326 — http://epsg.io/4326
-* we could have just set it using st_set_crs()
+* The EPSG code for the WGS84 World Geodetic System (usually the default CRS for most spatial data) is 4326 — _http://epsg.io/4326_
+* we could have just set it using `st_set_crs()`
 * **Normally if a layer has a missing CRS, it’s WGS84. But check for any metadata that might list it.**
 <img width="1792" alt="Screen Shot 2565-10-01 at 12 58 31" src="https://user-images.githubusercontent.com/112912532/193386667-67b9e887-2728-48cd-a123-4a0abd88b7c7.png">
 
@@ -46,19 +46,19 @@ k
 m
 2
  .
-* Download the data from: https://www.worldclim.org/data/worldclim21.html
+* Download the data from: _https://www.worldclim.org/data/worldclim21.html_
 * Unzip and move the data to your project folder. Now load the data. We could do this individually
 * Then have a quick look at the data, we can see it’s again in the geographic projection of WGS84.
 <img width="1792" alt="Screen Shot 2565-10-01 at 13 06 36" src="https://user-images.githubusercontent.com/112912532/193388426-6831a08a-bd0c-46cc-aeaf-1e6730b1feaa.png">
 
 > 3.5.3 Data Loading
 
-* A better and more efficient way is to firstly list all the files stored within our directory with dir_info() from the fs pacakge, then use dplyr in conjunction with str_detect() from stringr to search for filenames containing tif. Finally just select the paths.
-* firstly explore what dir_info() does
+* A better and more efficient way is to firstly list all the files stored within our directory with `dir_info()` from the fs pacakge, then use dplyr in conjunction with `str_detect() `from stringr to search for filenames containing tif. Finally just select the paths.
+* firstly explore what `dir_info()` does
 <img width="1792" alt="Screen Shot 2565-10-01 at 21 37 52" src="https://user-images.githubusercontent.com/112912532/193410073-2a9d1ef8-430a-4753-8d8a-8c2d85998023.png">
 
-* the function select() exists both within the dplyr and raster package so to make sure you use the right one dplyr::select forces select from dplyr.
-* using pull() from dplyr which is the same as the $ often used to extract columns as in the next stage the input must be filenames as characters
+* the function `select()` exists both within the dplyr and raster package so to make sure you use the right one dplyr::select forces select from dplyr.
+* using `pull()` from dplyr which is the same as the $ often used to extract columns as in the next stage the input must be filenames as characters
 <img width="1792" alt="Screen Shot 2565-10-01 at 21 45 59" src="https://user-images.githubusercontent.com/112912532/193410299-68dee1d6-2dbd-44be-8bcd-289f47053331.png">
 
 *  load all of the data straight into a raster stack. A raster stack is a collection of raster layers with the same spatial extent and resolution.
@@ -120,7 +120,22 @@ m
 <img width="1792" alt="Screen Shot 2565-10-04 at 15 58 24" src="https://user-images.githubusercontent.com/112912532/193754936-1f98914a-f2b3-466e-a22a-47bdb52123a9.png">
 
 *  need to put our variable (months) into a one column using pivot_longer(). Here, we are saying select columns 1-12 (all the months) and place them in a new column called Month and their values in another called Temp
-* subset the data, selecting two months using filter() from dplyr
+* subset the data, selecting two months using `filter()` from dplyr
 * elect the colour and fill based on the variable (which is our month). The intercept is the mean we just calculated, with the lines also based on the coloumn variable
 <img width="1792" alt="Screen Shot 2565-10-04 at 16 09 52" src="https://user-images.githubusercontent.com/112912532/193756840-b4b86161-ccf8-4f54-a6c3-1546bda3ba2c.png">
 
+***
+
+
+`library(rgdal)
+library(tmap)
+library(tmaptools)
+library(RSQLite)
+library(spatial)
+library(sp)
+library(raster)
+library(dplyr)
+library(tidyr)
+library(rmapshaper)
+library(ggplot2)
+library(here)`
