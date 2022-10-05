@@ -124,6 +124,10 @@ m
 * elect the colour and fill based on the variable (which is our month). The intercept is the mean we just calculated, with the lines also based on the coloumn variable
 <img width="1792" alt="Screen Shot 2565-10-04 at 16 09 52" src="https://user-images.githubusercontent.com/112912532/193756840-b4b86161-ccf8-4f54-a6c3-1546bda3ba2c.png">
 
+<img width="1792" alt="Screen Shot 2565-10-05 at 17 29 28" src="https://user-images.githubusercontent.com/112912532/194086900-889323da-f300-400a-97c2-5866fe37ed02.png">
+
+<img width="1792" alt="Screen Shot 2565-10-05 at 23 15 47" src="https://user-images.githubusercontent.com/112912532/194086967-9134c9eb-2d28-43cb-b97e-8d1a95f9d86a.png">
+
 ***
 
 
@@ -138,4 +142,6 @@ library(dplyr)
 library(tidyr)
 library(rmapshaper)
 library(ggplot2)
-library(here)`
+library(here)
+library(later)
+library(plotly)`
