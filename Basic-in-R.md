@@ -1,6 +1,4 @@
-### Basic data types and data structures in R
-***
-
+# Basic data types and data structures in R
 
 Before we start delving deep into R for geospatial analysis, we need to have a good understanding of how R handles and stores different types of data. We also need to know how to undertake different operations on data.
 
@@ -16,9 +14,8 @@ There are 3 main data types in R, and they are as follows:
 
 **Charcater** variable consists of text, such as the name of something. We write character values in R by putting our character values inside " ", or double quotes.
 
-### Variable
-***
 
+#  Variable
 Just before digging any deeper, we need to know how to assign values to any variable. So, what is variable? It's like a container, which holds different values of different types (or the same type). When assigning multiple values to any variable, we write the variable name to the left, followed by an **<-** or **=** and then value. So, if we want to assign 2 to a variable x, we can write either of the two:
 
 `X <- 2`
@@ -27,8 +24,8 @@ or
 
 `X = 2`
 
-### Data structures in R
-***
+
+# Data structures in R
 
 The data structures in R are as follow:
 
@@ -38,6 +35,7 @@ The data structures in R are as follow:
 * Data frames
 * Lists
 * Factors
+
 
 > **Vectors**
 
@@ -55,8 +53,8 @@ What happens if we mix different types such as both numerics and characters? It 
 
 **>> [1] "1" "2.0" "3.0" "4" "5" "Hello" "OK"**
 
-### Basic operations with Vector
-***
+
+# Basic operations with Vector
 
 Suppose the prices of 3 commodities, namely potatoes, rice, and oil were $10, $20, and $30 respectively in January 2018, denoted by the vector `jan_price`, and the prices of all these 3 elements increased by $1, $2, and $3 respectively in March 2018, denoted by the vector increase. Then, we can add 2 vectors `mar_price` and increase to get the new price as follow:
 
@@ -104,8 +102,8 @@ If we want to select all items but the third one, we need to use `-` in the foll
 
 **>> [1] 10 20**
 
-### Matrix
-***
+
+# Matrix
 
 Suppose, we also have the prices of these 3 items for the month of June as follows:
 
@@ -124,4 +122,11 @@ Now suppose we change our mind and want to arrange this with the items displayed
 `all_prices2 <- matrix(c(jan_price,mar_price_june_price),nrow=3,byrow=TRUE`
 
 `all_prices2`
+
+<img width="786" alt="Screen Shot 2565-10-15 at 17 58 25" src="https://user-images.githubusercontent.com/112912532/195978280-1266718b-3c6b-49eb-b561-6d904b8290fa.png">
+
+We can see that here `jan_price` is considered as the first row, `mar_price` as the second row, and `june_price`, as the third row in `all_prices2`.
+
+
+
 
