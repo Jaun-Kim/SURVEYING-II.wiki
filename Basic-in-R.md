@@ -127,6 +127,35 @@ Now suppose we change our mind and want to arrange this with the items displayed
 
 We can see that here `jan_price` is considered as the first row, `mar_price` as the second row, and `june_price`, as the third row in `all_prices2`.
 
+# Array
+
+Arrays are also like matrices, but they allow allow us to have more than 2 dimensions. The `all_prices2` row has prices of different items for January, March, and June 2018. Now, suppose we also want to record prices for 2017. We can do so by using `array()` and in this case we want to add two 3x3 matrices where the first one corresponds to 2018 and the latter matrix corresponds to 2017. In `array(m,n,p)`, `m` and `n` stand for the dimensions of the matrix and `p` stands for how many matrices we want to store.
+
+In the following example, we define 6 vectors for 3 different months for 2 different years. Now we create an array by combining 6 different vectors using `c()` and by using the inside `array()` as inputs as follows:
+
+`# Create six vectors `
+
+`jan_2018 <- c(10,11,20)`
+
+`mar_2018 <- c(20,22,25)`
+
+`june_2018 <- c(30,33,33)`
+
+`jan_2017 <- c(10,10,17)`
+
+`mar_2017 <- c(18,23,21)`
+
+`June_2017 <- c(25,31,35)`
+
+`# Now Combined these vectors into array`
+
+`combined <- array(c(jan_2018,mar_2018,june_2018,jan_2017,mar_2017,june_2017),dim=c(3,3,2))`
+
+`combined`
+
+<img width="889" alt="Screen Shot 2565-10-15 at 18 16 50" src="https://user-images.githubusercontent.com/112912532/195978908-d88cc548-874a-4e08-b172-b0820b22a354.png">
+
+We can now see that we have 2 matrices of 3x3 dimensions, as in the output as follows:
 
 
 
