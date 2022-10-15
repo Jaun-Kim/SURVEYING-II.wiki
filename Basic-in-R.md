@@ -241,3 +241,47 @@ We can now use `cbind()` to add `aug_price` as a new column to `all_prices`4 :
 
 Now `all_prices4` has a new column `aug_price` added to it.
 
+# Lists
+
+Now, `items`, `jan_price` and `mar_price` have 4 elements whereas `jun_price` has 3 elements. So, we can't use a data frame in this case to store all of these values in a single variable. Instead, we can use Lists. Using `list`s, we can get almost almost all the advantages of a data frame in addition to its capacity for storing different sets of elements (columns in the case of data frames) with different lengths :
+
+> `all_prices_list2 <- list(items,jan_price,mar_price,jun_price)`
+
+> `all_prices_list2`
+
+<img width="601" alt="Screen Shot 2565-10-15 at 21 15 40" src="https://user-images.githubusercontent.com/112912532/195985886-d88252b9-6b87-41ac-8558-ee046a134589.png">
+
+We can now see that `all_prices_list2` has a different structure than that of a data frame.
+
+Accessing list elements can be done by either using `[]` or `[[]]` where the former gives back a list and the latter gives back elements in its original data type. We can get the values of `jan_price` in the following way:
+
+> `all_prices_list2[2]`
+
+<img width="453" alt="Screen Shot 2565-10-15 at 21 19 17" src="https://user-images.githubusercontent.com/112912532/195986002-5d45e7ce-f128-459d-a1d3-010ac3c8b1ae.png">
+
+Using `[]`, we are returned with the second element of `all_prices_list2` as a list again.
+
+Note that, by using [], what we get back is another list and we can't use different mathematical operations on it directly.
+
+> `class(all_prices_list2[2])`
+
+**>> [1] "list"**
+
+We can get this data in original data type (that is, a numeric vector) by using `[[]]` instead of `[]` :
+
+> `all_prices_list2[[2]]`
+
+**>> [1] 10 20 30 15**
+
+We can see that it is numeric and we can check further to confirm that it is numeric:
+
+> `class(all_prices_list2[[2]])`
+
+The following result confirms that it is indeed a numeric vector:
+
+**>> [1] "numeric"**
+
+We can also create categorical variables with factor().
+
+Suppose we have a numeric vector x and we want to convert it to a factor, we can do so by following the code as shown as of
+
