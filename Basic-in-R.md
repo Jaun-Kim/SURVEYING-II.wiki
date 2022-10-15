@@ -1,0 +1,127 @@
+### Basic data types and data structures in R
+***
+
+
+Before we start delving deep into R for geospatial analysis, we need to have a good understanding of how R handles and stores different types of data. We also need to know how to undertake different operations on data.
+
+There are 3 main data types in R, and they are as follows:
+
+* Numerics
+* Logical (or Boolean)
+* Character 
+
+**Numercis** are any numbers with decimal values; thus 21.0 and 21.1 are both numerics. We can use addition, subtraction, multiplication, division, and so on, with these numerics. Interestingly, R also considers integer numbers to be numerics.
+
+**Logical** data consists of TRUE and FALSE; they are mainly used for different comparisons. 
+
+**Charcater** variable consists of text, such as the name of something. We write character values in R by putting our character values inside " ", or double quotes.
+
+### Variable
+***
+
+Just before digging any deeper, we need to know how to assign values to any variable. So, what is variable? It's like a container, which holds different values of different types (or the same type). When assigning multiple values to any variable, we write the variable name to the left, followed by an **<-** or **=** and then value. So, if we want to assign 2 to a variable x, we can write either of the two:
+
+`X <- 2`
+
+or
+
+`X = 2`
+
+### Data structures in R
+***
+
+The data structures in R are as follow:
+
+* Vectors
+* Matrices
+* Arrays 
+* Data frames
+* Lists
+* Factors
+
+> **Vectors**
+
+Vectors are used to store single or multiple values of similar data types in a variable and are considered to be 1-dimensional arrays. That means that the X variable we just defined is a vector. If we want to create a vector with multiple numeric values, we assign as before with one additional rules: we put all the values inside `c( )` and separate all values with, except the last value. Let's look at an example:
+
+`val <- c(1,2,3,4,5,6)`
+
+`val`
+
+**>> [1] 1 2 3 4 5 6**
+
+What happens if we mix different types such as both numerics and characters? It works! (A variable's name is arbitrarily names as val, but you can name your variable anything that you feel appropriate, anything!) Except in some case, such as variable names, shouldn't start with any special character:
+
+`X <- c(1,2.0,3.0,4,5,"Hello","OK")`
+
+**>> [1] "1" "2.0" "3.0" "4" "5" "Hello" "OK"**
+
+### Basic operations with Vector
+***
+
+Suppose the prices of 3 commodities, namely potatoes, rice, and oil were $10, $20, and $30 respectively in January 2018, denoted by the vector `jan_price`, and the prices of all these 3 elements increased by $1, $2, and $3 respectively in March 2018, denoted by the vector increase. Then, we can add 2 vectors `mar_price` and increase to get the new price as follow:
+
+`jan_price <- c(10,20,30)`
+
+`increase <- c(1,2,3)`
+
+`mar_price <- jan_price + increase`
+
+`mar_price`
+
+**>> [1] 11 22 33**
+
+Similarly, we can subtract and multiply. Remember that R uses element-wise computation, meaning that if we multiply 2 vectors which are of the same size, the first element of the first vector will be multiplied by the first element of the second vector, and the second element of the second vector will be multiplied by the second element of the second vector, and as such:
+
+`x <- c(10,20,30)`
+
+`y <- c(1,2,3)`
+
+`x*y`
+
+**>> [1] 10 40 90**
+
+If we multiply a vector with multiple values by a single value, that latter vlaue multiplies every single element of the vector separately. This is demonstarated in the following example:
+
+`x*2`
+
+**>> [1] 20 40 60**
+
+As a vector does element-wise computation, if we check for any condition, the condition will be checked for each element. Thus, if we want to know which values in x are greater than 15:
+
+`x>15`
+
+**>> [1] FALSE TRUE TRUE**
+
+Indexing in R or the first element of any data types stars with 1; thus, the third or fourth element in R can be accessed with index 3 or 4. We need to access any particular index of a variable with a variable name followed by the index inside `[ ]`. Thus, the third element of `x` can be accessed as follows:
+
+`x[3]`
+
+**>> [1] 30**
+
+If we want to select all items but the third one, we need to use `-` in the following way:
+
+`x[-3]`
+
+**>> [1] 10 20**
+
+### Matrix
+***
+
+Suppose, we also have the prices of these 3 items for the month of June as follows:
+
+`June_price <- c(20,25,33)`
+
+Now if we want to stack all these 3 months in a single variable, we can't use vectors anymore; we need a new data structure. One of the data structures to rescue in this case is the matrix. A matrix is basically a 2-dimensional array of data elements with a number of rows and columns fixed. Like a vector, a matrix can also contain just one type of element; a mix of 2 types is not allowed. To combine these 3 vectors with every row corresponding to a particular month's prices of different items and every column corresponding to prices of different items in a particular month, what we can do is first combine these 3 vectors inside a `matrix()` command, followed by a `,now=3` , indicating the fact that there are 3 different items(for example, items are arraged row-wise and months are arranged column-wise).
+
+`all_prices <- matrix(c(jan_price,mar_price,june_price),nrow=3`
+
+`all_prices`
+
+<img width="671" alt="Screen Shot 2565-10-15 at 17 51 19" src="https://user-images.githubusercontent.com/112912532/195978025-6a2eac7f-f88b-43b3-85ed-39141256adec.png">
+
+Now suppose we change our mind and want to arrange this with the items displayed column-wise and the prices displayed row-wise; that is, the first row corresponds to the prices of different items in a particular month and the first column corresponds to the first month's(January's) prices of different items, with that arrangement continuing for every other row and column. We can do so very easily by mentioning `byrow=TRUE` inside the matrix. `byrow=TURE` arranges the values of vectors row-wise. It arranges the matrix by aligning all the elements row-wise allowing for its dimensions:
+
+`all_prices2 <- matrix(c(jan_price,mar_price_june_price),nrow=3,byrow=TRUE`
+
+`all_prices2`
+
