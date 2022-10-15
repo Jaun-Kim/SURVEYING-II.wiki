@@ -139,13 +139,13 @@ In the following example, we define 6 vectors for 3 different months for 2 diffe
 
 `mar_2018 <- c(20,22,25)`
 
-`june_2018 <- c(30,33,33)`
+`jun_2018 <- c(30,33,33)`
 
 `jan_2017 <- c(10,10,17)`
 
 `mar_2017 <- c(18,23,21)`
 
-`June_2017 <- c(25,31,35)`
+`jun_2017 <- c(25,31,35)`
 
 `# Now Combined these vectors into array`
 
@@ -156,6 +156,49 @@ In the following example, we define 6 vectors for 3 different months for 2 diffe
 <img width="889" alt="Screen Shot 2565-10-15 at 18 16 50" src="https://user-images.githubusercontent.com/112912532/195978908-d88cc548-874a-4e08-b172-b0820b22a354.png">
 
 We can now see that we have 2 matrices of 3x3 dimensions, as in the output as follows:
+
+# Data Frames
+
+Data frames are like matrices, except for the one additional advantage that we can now have a mix of different element types in a data frame. For example, we can now store both numeric and character elements in this data structure. Now, we can also put the names of different food items along with their prices in different months to be stored in a data frame. First, define a variable with the names of different food items:
+
+`items <- c("potato","rice","oil")`
+
+We can define a data frame using `data.frame` as follows:
+
+`all_prices3 <- data.frame(items, jan_price,mar_price,jun_price)`
+
+`all_prices3`
+
+<img width="677" alt="Screen Shot 2565-10-15 at 18 30 43" src="https://user-images.githubusercontent.com/112912532/195979400-6abb9eef-f88e-47ff-bd98-f66f63898d4b.png">
+
+Accessing elements in a data frame can be done by using either `[[]]` or `$`. To select all the values of mar_price or the second column, we can do either of the 2 methods provided as follows:
+
+`all_prices3$mar_price`
+
+**>> [1] 11 22 33**
+
+Similarly, there is the following:
+
+`all_prices3[["mar_price]]`
+
+**>> [1] 11 22 33**
+
+We now find the same output as we found by using the `$` sign
+
+We can also use `[]` to access a data frame. In this case, we can utilize both the row and column dimensions to access elements using the row index indicated by the number before, and the column index indicated by the number after. For example, if we wanted to access the second row and third column of `all_prices3`, we would writhe this:
+
+`all_price3[2,3]`
+
+**>> [1] 22**
+
+Here, for simplicity, we will drop items column from `all_prices3` using `-` and rename the new variable as all_prices4 and we can define this value in a new vector pen as follows:
+
+`all_prices4 <- all_prices3[-1]`
+`all_prices4`
+
+<img width="677" alt="Screen Shot 2565-10-15 at 18 42 33" src="https://user-images.githubusercontent.com/112912532/195979864-1098cb24-a5c2-40dc-ac6b-37f215991732.png">
+
+
 
 
 
