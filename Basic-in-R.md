@@ -283,5 +283,74 @@ The following result confirms that it is indeed a numeric vector:
 
 We can also create categorical variables with factor().
 
-Suppose we have a numeric vector x and we want to convert it to a factor, we can do so by following the code as shown as of
+Suppose we have a numeric vector `x` and we want to convert it to a `factor`, we can do so by following the code as shown as follows:
+
+> `x <- c(1,2,3)`
+
+> `x <- factor(x)`
+
+> `class(x)`
+
+**>> [1] "factor"**
+
+# Looping, functions, and apply family in R
+
+Looping allows us to do repetitive task in a couple of lines of code, saving us much effort and time. Functions allow us to write a block of instructions that could be modified to work according to the way they are being called. Combining the power of looping, functions, and apply family in R allows us to loop thru the elements of a data type, or similar, and apply a function or use a block of instructions on each of these.
+
+# Looping in R
+
+Suppose we want to loop thru all the values of the jan_price column inside all_prices4 and square them and return them. We can do so in the following way:
+
+> `jan <- all_princes4$jan_price`
+
+> `for(price in jan){`
+
+> `print(price^2)`
+
+> `}`
+
+<img width="353" alt="Screen Shot 2565-10-16 at 11 13 56" src="https://user-images.githubusercontent.com/112912532/196014677-1ef41ef7-29ea-4974-8735-a5dbc9f992cf.png">
+
+This prints a square of all the prices in January as follows.
+
+# Functions in R
+
+We can also achieve the previous result by using a function. Let's name this function square:
+
+> `square <- function(data){`
+
+> `for(price in date){`
+
+> `print(price^2)`
+
+> `}`
+
+> `}`
+
+> `square(all_prices4$jan_price)`
+
+<img width="371" alt="Screen Shot 2565-10-16 at 11 19 14" src="https://user-images.githubusercontent.com/112912532/196014819-fba74db2-27b7-4c8b-9c75-fcd39de853ab.png">
+
+The following output also shows the squared price of jan_price.
+
+Now suppose we want to have the ability to take elements to any power, not just square. We can attain it by making a little tweak to the function:
+
+> `power_function <- function(data,power){`
+
+> `for(price in data){`
+
+> `}`
+
+> `}`
+
+> `power_function(all_prices4$jun_price,4)`
+
+<img width="437" alt="Screen Shot 2565-10-16 at 11 24 15" src="https://user-images.githubusercontent.com/112912532/196014928-c148474f-f59b-4e39-9ee7-c0ac510c5cac.png">
+
+We can see that the jun_price column is taken to the fourth power as follows.
+
+
+
+
+
 
