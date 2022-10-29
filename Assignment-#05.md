@@ -50,5 +50,16 @@
 
 5. Let’s now count our hotels per London borough using Join Attributes by Location (Summary). Note i selected the osm_id field to summarise using count in summaries to calcualte….
 
-<img width="993" alt="Screen Shot 2565-10-29 at 13 19 09" src="https://user-images.githubusercontent.com/112912532/198813539-9fd65212-3abc-403c-9e72-0395d9fe9cc5.png">
+<img width="993" alt="Screen Shot 2565-10-29 at 20 51 23" src="https://user-images.githubusercontent.com/112912532/198829912-43f7ccbc-5674-4b92-849f-06c0a31b66a9.png">
+
+6. To load the data click Data Source Manager > Delimited Text:
+
+<img width="1431" alt="Screen Shot 2565-10-29 at 20 55 21" src="https://user-images.githubusercontent.com/112912532/198830043-56f4e6f6-8ae8-4e8d-a096-edf2ca65fe3b.png">
+
+<img width="1792" alt="Screen Shot 2565-10-29 at 20 55 50" src="https://user-images.githubusercontent.com/112912532/198830067-eb5ea5e4-8ab0-40a0-b6c5-28bbca7ee0bf.png">
+
+## 5.6.3 Map data
+
+
+
 
