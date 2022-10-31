@@ -56,10 +56,18 @@
 
 <img width="1431" alt="Screen Shot 2565-10-29 at 20 55 21" src="https://user-images.githubusercontent.com/112912532/198830043-56f4e6f6-8ae8-4e8d-a096-edf2ca65fe3b.png">
 
-<img width="1792" alt="Screen Shot 2565-10-29 at 20 55 50" src="https://user-images.githubusercontent.com/112912532/198830067-eb5ea5e4-8ab0-40a0-b6c5-28bbca7ee0bf.png">
 
 ## 5.6.3 Map data
 
+<img width="937" alt="Screen Shot 2565-10-31 at 10 40 29" src="https://user-images.githubusercontent.com/112912532/198914396-d590d668-67e7-4695-b28a-4ea358e04cad.png">
+
+<img width="1792" alt="Screen Shot 2565-10-31 at 10 36 19" src="https://user-images.githubusercontent.com/112912532/198914282-f5aad8f4-936b-4ee7-9f02-b739a79f4dd4.png">
+
+<img width="1792" alt="Screen Shot 2565-10-31 at 10 39 57" src="https://user-images.githubusercontent.com/112912532/198914335-be2f5b12-30e8-414f-8c21-2090a21e00df.png">
+
+## 5.6.4 Export map
+
+<img width="1456" alt="Screen Shot 2565-10-30 at 23 38 00" src="https://user-images.githubusercontent.com/112912532/198914492-7d6f835e-f402-4103-a1fd-87ac729f08e8.png">
 
 
 
