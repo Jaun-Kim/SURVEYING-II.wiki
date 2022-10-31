@@ -63,6 +63,8 @@
 
 <img width="1792" alt="Screen Shot 2565-10-31 at 10 36 19" src="https://user-images.githubusercontent.com/112912532/198914282-f5aad8f4-936b-4ee7-9f02-b739a79f4dd4.png">
 
+<img width="937" alt="Screen Shot 2565-10-31 at 10 45 33" src="https://user-images.githubusercontent.com/112912532/198914777-c1164dde-6f8d-4ac9-acbf-277da69d879f.png">
+
 <img width="1792" alt="Screen Shot 2565-10-31 at 10 39 57" src="https://user-images.githubusercontent.com/112912532/198914335-be2f5b12-30e8-414f-8c21-2090a21e00df.png">
 
 ## 5.6.4 Export map
